@@ -1,0 +1,8 @@
+# Format: TYPE|DESCRIPTION|AMOUNT
+# TYPE: INC (Income) or EXP (Expense)
+# AMOUNT: Positive decimal number
+
+EXP|Electricity Bill|-100.00
+EXP|Hot Dog|-50.00
+INC|test |75.00
+INC|Mother |100.00
